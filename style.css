@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: linear-gradient(135deg, #f6e8d5, #d8e8e8, #f3d6b3);
+    color: #4b3b35;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px 30px;
+}
+
+header h1 {
+    font-size: 60px;
+    color: #7c6655;
+    letter-spacing: 4px;
+    text-transform: lowercase;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 16px;
+    color: #806f63;
+}
+
+hr {
+    width: 80%;
+    margin: auto;
+    border: none;
+    border-top: 1px solid rgba(100, 80, 60, 0.3);
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.music-box {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.55);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(80, 60, 40, 0.15);
+    backdrop-filter: blur(5px);
+}
+
+.music-box img {
+    width: 100%;
+    max-width: 450px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s ease;
+}
+
+.music-box img:hover {
+    transform: scale(1.03);
+}
+
+audio {
+    width: 90%;
+    max-width: 450px;
+}
+
+.lyrics {
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.6);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(80, 60, 40, 0.12);
+}
+
+.lyrics h2 {
+    color: #8b6f5b;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.lyrics h2:first-child {
+    margin-top: 0;
+}
+
+.lyrics p {
+    white-space: pre-line;
+    line-height: 1.9;
+    font-size: 17px;
+    color: #594a42;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    background: rgba(90, 70, 55, 0.15);
+    color: #66554b;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 42px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .music-box {
+        padding: 20px;
+    }
+
+    .music-box img {
+        height: 300px;
+    }
+
+    .lyrics {
+        padding: 25px;
+    }
+
+    .lyrics p {
+        font-size: 15px;
+    }
+}
